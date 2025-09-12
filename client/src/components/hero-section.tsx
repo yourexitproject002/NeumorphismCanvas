@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { TrendingUp, Activity, Zap } from "lucide-react";
+import { Shield, Lock } from "lucide-react";
 
 export default function HeroSection() {
   return (
@@ -20,10 +20,11 @@ export default function HeroSection() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.4 }}
               >
-                Auralo is an <span className="gradient-text">AI-powered HUD</span> for Web3 that delivers<br/>
-                <span className="text-muted-foreground">real-time market sentiment, token launches, smart alerts, and AI insights -</span> 
-                <span className="gradient-text">all in one seamless view.</span><br/>
-                <span className="gradient-text">Stay ahead</span> <span className="text-muted-foreground">of every move without switching tabs.</span>
+                <span className="gradient-text">One OS. Infinite Security.</span><br/>
+                <span className="gradient-text">Decentralized Intelligence.</span><br/>
+                <span className="text-muted-foreground">SentriOS is a next-generation operating system for Web3 and AI agents —</span> 
+                <span className="gradient-text">designed to protect your identity, data, and assets</span><br/>
+                <span className="text-muted-foreground">with the highest level of security, privacy, and decentralization.</span>
               </motion.h1>
             </div>
             
@@ -38,7 +39,7 @@ export default function HeroSection() {
                   className="bg-primary text-primary-foreground px-8 py-4 rounded-lg neumorphic-hover font-semibold text-lg"
                   data-testid="hero-cta-early-access"
                 >
-                  Get Early Access
+                  Launch App
                 </Button>
               </motion.div>
               <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
@@ -47,7 +48,7 @@ export default function HeroSection() {
                   className="neumorphic px-8 py-4 rounded-lg font-semibold text-lg hover:bg-muted transition-colors"
                   data-testid="hero-cta-docs"
                 >
-                  View Documentation
+                  Read Docs
                 </Button>
               </motion.div>
             </motion.div>
@@ -65,10 +66,10 @@ export default function HeroSection() {
               whileHover={{ rotateY: 5, rotateX: 5 }}
               transition={{ type: "spring", stiffness: 300, damping: 30 }}
             >
-              {/* Modern dashboard with multiple panels showing crypto data */}
+              {/* Modern dashboard with multiple panels showing security/privacy features */}
               <div className="aspect-video bg-black rounded-xl overflow-hidden relative" data-testid="dashboard-mockup">
                 <div className="absolute inset-4 grid grid-cols-3 gap-4">
-                  {/* Left Panel - Portfolio */}
+                  {/* Left Panel - SentriVault */}
                   <motion.div 
                     className="bg-gray-900 rounded-lg p-4 space-y-3"
                     initial={{ opacity: 0, scale: 0.8 }}
@@ -76,26 +77,26 @@ export default function HeroSection() {
                     transition={{ duration: 0.6, delay: 0.8 }}
                   >
                     <div className="flex items-center justify-between">
-                      <span className="text-green-400 text-xs font-semibold">PORTFOLIO</span>
+                      <span className="text-green-400 text-xs font-semibold">SENTRIVAULT</span>
                       <div className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
                     </div>
                     <div className="space-y-2">
                       <div className="flex justify-between items-center">
-                        <span className="text-white text-xs">ETH</span>
-                        <span className="text-green-400 text-xs">+5.2%</span>
+                        <span className="text-white text-xs">Private Keys</span>
+                        <span className="text-green-400 text-xs">Secure</span>
                       </div>
                       <div className="flex justify-between items-center">
-                        <span className="text-white text-xs">BTC</span>
-                        <span className="text-red-400 text-xs">-2.1%</span>
+                        <span className="text-white text-xs">Data Vault</span>
+                        <span className="text-green-400 text-xs">Encrypted</span>
                       </div>
                       <div className="flex justify-between items-center">
-                        <span className="text-white text-xs">SOL</span>
-                        <span className="text-green-400 text-xs">+8.7%</span>
+                        <span className="text-white text-xs">Identity</span>
+                        <span className="text-green-400 text-xs">Protected</span>
                       </div>
                     </div>
                   </motion.div>
 
-                  {/* Center Panel - Market Alerts */}
+                  {/* Center Panel - Security Alerts */}
                   <motion.div 
                     className="bg-gray-900 rounded-lg p-4 space-y-3"
                     initial={{ opacity: 0, scale: 0.8 }}
@@ -103,20 +104,20 @@ export default function HeroSection() {
                     transition={{ duration: 0.6, delay: 1.0 }}
                   >
                     <div className="flex items-center justify-between">
-                      <span className="text-blue-400 text-xs font-semibold">MARKET ALERTS</span>
+                      <span className="text-blue-400 text-xs font-semibold">SECURITY ALERTS</span>
                       <div className="w-2 h-2 bg-blue-400 rounded-full animate-pulse"></div>
                     </div>
                     <div className="space-y-2">
-                      <div className="bg-red-500/20 border border-red-500/30 rounded p-2">
-                        <span className="text-red-400 text-xs">Whale Alert: Large BTC Movement</span>
+                      <div className="bg-green-500/20 border border-green-500/30 rounded p-2">
+                        <span className="text-green-400 text-xs">VPN Connection Secure</span>
                       </div>
                       <div className="bg-green-500/20 border border-green-500/30 rounded p-2">
-                        <span className="text-green-400 text-xs">New Token Launch Detected</span>
+                        <span className="text-green-400 text-xs">Mail Encryption Active</span>
                       </div>
                     </div>
                   </motion.div>
 
-                  {/* Right Panel - Technical Analysis */}
+                  {/* Right Panel - Privacy Monitor */}
                   <motion.div 
                     className="bg-gray-900 rounded-lg p-4 space-y-3"
                     initial={{ opacity: 0, scale: 0.8 }}
@@ -124,22 +125,27 @@ export default function HeroSection() {
                     transition={{ duration: 0.6, delay: 1.2 }}
                   >
                     <div className="flex items-center justify-between">
-                      <span className="text-purple-400 text-xs font-semibold">TECHNICAL ANALYSIS</span>
+                      <span className="text-purple-400 text-xs font-semibold">PRIVACY MONITOR</span>
                       <div className="w-2 h-2 bg-purple-400 rounded-full"></div>
                     </div>
-                    {/* Mini Chart */}
-                    <div className="h-12 bg-gray-800 rounded relative overflow-hidden">
-                      <svg viewBox="0 0 100 40" className="w-full h-full">
-                        <motion.polyline 
-                          points="0,35 20,25 40,30 60,15 80,20 100,10" 
-                          fill="none" 
-                          stroke="#f25446" 
-                          strokeWidth="2"
-                          initial={{ pathLength: 0 }}
-                          animate={{ pathLength: 1 }}
-                          transition={{ duration: 2, delay: 1.4 }}
+                    {/* Privacy Level Indicator */}
+                    <div className="h-12 bg-gray-800 rounded relative overflow-hidden flex items-center justify-center">
+                      <motion.div 
+                        className="w-full h-2 bg-gray-700 rounded-full relative overflow-hidden"
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        transition={{ duration: 0.5, delay: 1.4 }}
+                      >
+                        <motion.div 
+                          className="h-full bg-gradient-to-r from-green-500 to-blue-500 rounded-full"
+                          initial={{ width: 0 }}
+                          animate={{ width: '85%' }}
+                          transition={{ duration: 2, delay: 1.6 }}
                         />
-                      </svg>
+                      </motion.div>
+                    </div>
+                    <div className="text-center">
+                      <span className="text-green-400 text-xs font-semibold">Privacy: 85%</span>
                     </div>
                   </motion.div>
                 </div>
@@ -176,7 +182,7 @@ export default function HeroSection() {
                 delay: 1
               }}
             >
-              <TrendingUp className="text-white" size={20} />
+              <Shield className="text-white" size={20} />
             </motion.div>
 
             <motion.div 
@@ -192,7 +198,7 @@ export default function HeroSection() {
                 delay: 2
               }}
             >
-              <Activity className="text-white" size={16} />
+              <Lock className="text-white" size={16} />
             </motion.div>
           </motion.div>
         </div>
