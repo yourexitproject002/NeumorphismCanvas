@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { TrendingUp, Radar, Activity, CheckCircle } from "lucide-react";
+import { Mail, Cloud, Key, Shield, CheckCircle, CreditCard } from "lucide-react";
 
 export default function FeaturesSection() {
   const ref = useRef(null);
@@ -49,13 +49,13 @@ export default function FeaturesSection() {
             className="text-4xl md:text-5xl font-bold font-chakra"
             variants={itemVariants}
           >
-            <span className="gradient-text">One HUD. Total Market Awareness.</span>
+            Core <span className="gradient-text">Security Modules</span>
           </motion.h2>
           <motion.p 
             className="text-xl text-muted-foreground max-w-3xl mx-auto"
             variants={itemVariants}
           >
-            Explore the features that let you track, analyze, and act on Web3 markets in real time | all from one AI-powered overlay.
+            Discover the powerful modules that make SentriOS your ultimate privacy and security OS for Web3 and AI agents.
           </motion.p>
         </motion.div>
 
@@ -70,16 +70,16 @@ export default function FeaturesSection() {
             className="space-y-6"
             variants={itemVariants}
           >
-            <h3 className="text-3xl font-bold font-chakra">Real-Time Market Intelligence</h3>
+            <h3 className="text-3xl font-bold font-chakra">Privacy & Security Modules</h3>
             <p className="text-lg text-muted-foreground">
-              See market sentiment, whale movements, and new token launches the second they happen, with AI curating the noise into clear, actionable insights.
+              Comprehensive suite of privacy-first tools designed for Web3 and AI agents, ensuring your data, communications, and digital assets remain secure.
             </p>
             {/* Features List */}
             <div className="space-y-4">
               {[
-                "Sentiment Analysis Dashboard",
-                "Whale Movement Tracking", 
-                "Token Launch Detection"
+                "End-to-End Encryption",
+                "Decentralized Storage", 
+                "Zero-Knowledge Architecture"
               ].map((feature, index) => (
                 <motion.div 
                   key={feature}
@@ -107,9 +107,9 @@ export default function FeaturesSection() {
               className="neumorphic rounded-2xl overflow-hidden neumorphic-hover"
               whileHover={{ rotateY: 5, rotateX: 2 }}
               transition={{ type: "spring", stiffness: 300, damping: 30 }}
-              data-testid="intelligence-dashboard"
+              data-testid="security-dashboard"
             >
-              {/* Sleek modern monitor with thin bezels showing trading interface */}
+              {/* Sleek modern monitor with thin bezels showing security interface */}
               <div className="aspect-video bg-gradient-to-br from-gray-100 to-gray-200 p-8">
                 <div className="bg-black rounded-lg h-full p-4 relative overflow-hidden">
                   {/* Dashboard Header */}
@@ -119,7 +119,7 @@ export default function FeaturesSection() {
                       <div className="w-3 h-3 bg-yellow-400 rounded-full"></div>
                       <div className="w-3 h-3 bg-green-400 rounded-full"></div>
                     </div>
-                    <span className="text-white text-xs font-semibold">AURALO INTELLIGENCE</span>
+                    <span className="text-white text-xs font-semibold">SENTRIOS MODULES</span>
                   </div>
                   
                   {/* Market Data Grid */}
@@ -131,8 +131,8 @@ export default function FeaturesSection() {
                         animate={isInView ? { scale: 1, opacity: 1 } : { scale: 0.8, opacity: 0 }}
                         transition={{ duration: 0.5, delay: 0.8 }}
                       >
-                        <div className="text-green-400 text-xs font-semibold mb-1">TRENDING</div>
-                        <div className="text-white text-xs">ETH: Bullish sentiment +15%</div>
+                        <div className="text-green-400 text-xs font-semibold mb-1">SENTRIVAULT</div>
+                        <div className="text-white text-xs">Assets secured with encryption</div>
                       </motion.div>
                       <motion.div 
                         className="bg-gray-800 rounded p-2"
@@ -140,8 +140,8 @@ export default function FeaturesSection() {
                         animate={isInView ? { scale: 1, opacity: 1 } : { scale: 0.8, opacity: 0 }}
                         transition={{ duration: 0.5, delay: 1.0 }}
                       >
-                        <div className="text-yellow-400 text-xs font-semibold mb-1">ALERTS</div>
-                        <div className="text-white text-xs">New DeFi launch detected</div>
+                        <div className="text-yellow-400 text-xs font-semibold mb-1">SENTRIVPN</div>
+                        <div className="text-white text-xs">Anonymous connection active</div>
                       </motion.div>
                     </div>
                     <motion.div 
@@ -150,7 +150,7 @@ export default function FeaturesSection() {
                       animate={isInView ? { scale: 1, opacity: 1 } : { scale: 0.8, opacity: 0 }}
                       transition={{ duration: 0.5, delay: 1.2 }}
                     >
-                      <div className="text-blue-400 text-xs font-semibold mb-1">TECHNICAL</div>
+                      <div className="text-blue-400 text-xs font-semibold mb-1">PRIVACY MONITOR</div>
                       <div className="h-16 relative">
                         <svg viewBox="0 0 100 60" className="w-full h-full">
                           <motion.polyline 
@@ -189,20 +189,20 @@ export default function FeaturesSection() {
               transition={{ type: "spring", stiffness: 300, damping: 30 }}
               data-testid="modular-plugins"
             >
-              <h4 className="text-lg font-bold mb-4 font-chakra">Modular HUD Plugins</h4>
+              <h4 className="text-lg font-bold mb-4 font-chakra">SentriOS Core Modules</h4>
               <p className="text-muted-foreground mb-6">
-                Add and arrange tools that matter to you, from DeFi scanners to on-chain alerts, for a fully personalized trading view.
+                Comprehensive suite of privacy and security tools designed for Web3 and AI agents to protect your digital life.
               </p>
               
               {/* Plugin Grid */}
               <div className="grid grid-cols-3 gap-4">
                 {[
-                  { name: "DeFi Scanner", color: "bg-primary", icon: <Radar size={16} /> },
-                  { name: "Price Alerts", color: "bg-blue-500", icon: <TrendingUp size={16} /> },
-                  { name: "Social Feed", color: "bg-green-500", icon: <Activity size={16} /> },
-                  { name: "AI Insights", color: "bg-purple-500", icon: <CheckCircle size={16} /> },
-                  { name: "News Feed", color: "bg-yellow-500", icon: <Activity size={16} /> },
-                  { name: "Risk Monitor", color: "bg-red-500", icon: <TrendingUp size={16} /> }
+                  { name: "SentriMail", color: "bg-primary", icon: <Mail size={16} /> },
+                  { name: "SentriCloud", color: "bg-blue-500", icon: <Cloud size={16} /> },
+                  { name: "SentriKey", color: "bg-green-500", icon: <Key size={16} /> },
+                  { name: "SentriVPN", color: "bg-purple-500", icon: <Shield size={16} /> },
+                  { name: "SentriAuth", color: "bg-yellow-500", icon: <CheckCircle size={16} /> },
+                  { name: "SentriPay", color: "bg-red-500", icon: <CreditCard size={16} /> }
                 ].map((plugin, index) => (
                   <motion.div
                     key={plugin.name}
@@ -227,15 +227,15 @@ export default function FeaturesSection() {
             className="order-1 lg:order-2 space-y-6"
             variants={itemVariants}
           >
-            <h3 className="text-3xl font-bold font-chakra">Modular HUD Plugins</h3>
+            <h3 className="text-3xl font-bold font-chakra">Comprehensive Security Suite</h3>
             <p className="text-lg text-muted-foreground">
-              Add and arrange tools that matter to you, from DeFi scanners to on-chain alerts, for a fully personalized trading view.
+              Complete ecosystem of privacy-first tools for secure communication, data storage, and digital asset management in Web3.
             </p>
             <div className="space-y-4">
               {[
-                "Drag-and-drop customization",
-                "Real-time data integration",
-                "Third-party API support"
+                "Military-grade encryption",
+                "Decentralized architecture",
+                "AI-agent integration"
               ].map((feature, index) => (
                 <motion.div 
                   key={feature}
