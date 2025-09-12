@@ -126,7 +126,7 @@ export default function HeroSection() {
           >
             <div className="neumorphic px-6 py-3 rounded-full">
               <span className="text-sm font-semibold text-foreground/60 flex items-center gap-2">
-                <Shield size={16} className="text-primary" />
+                <Shield size={16} className="text-red-500" />
                 The privacy-first OS for Web3 and AI agents
               </span>
             </div>
@@ -173,8 +173,8 @@ export default function HeroSection() {
               <Button 
                 className="px-10 py-4 rounded-2xl font-semibold text-lg shadow-2xl text-white"
                 style={{
-                  background: "linear-gradient(135deg, #3b82f6 0%, #2563eb 100%)",
-                  boxShadow: "0 10px 40px rgba(59, 130, 246, 0.4), 0 0 0 1px rgba(59, 130, 246, 0.2)",
+                  background: "linear-gradient(135deg, #ef4444 0%, #dc2626 100%)",
+                  boxShadow: "0 10px 40px rgba(239, 68, 68, 0.4), 0 0 0 1px rgba(239, 68, 68, 0.2)",
                 }}
                 data-testid="hero-cta-launch"
               >
@@ -208,19 +208,19 @@ export default function HeroSection() {
             transition={{ duration: 1, delay: 1 }}
           >
             <div className="flex items-center gap-2 text-sm font-medium text-foreground/70">
-              <Shield size={16} className="text-green-500" />
+              <Shield size={16} className="text-red-500" />
               Zero-Knowledge
             </div>
             <div className="flex items-center gap-2 text-sm font-medium text-foreground/70">
-              <Lock size={16} className="text-blue-500" />
+              <Lock size={16} className="text-red-400" />
               End-to-End Encrypted
             </div>
             <div className="flex items-center gap-2 text-sm font-medium text-foreground/70">
-              <Key size={16} className="text-purple-500" />
+              <Key size={16} className="text-red-600" />
               Self-Sovereign Identity
             </div>
             <div className="flex items-center gap-2 text-sm font-medium text-foreground/70">
-              <Database size={16} className="text-cyan-500" />
+              <Database size={16} className="text-red-500" />
               Decentralized Storage
             </div>
           </motion.div>
