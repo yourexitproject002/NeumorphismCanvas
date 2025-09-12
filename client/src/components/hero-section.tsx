@@ -125,7 +125,7 @@ export default function HeroSection() {
             transition={{ duration: 0.6 }}
           >
             <div className="neumorphic px-6 py-3 rounded-full">
-              <span className="text-sm font-semibold text-muted-foreground flex items-center gap-2">
+              <span className="text-sm font-semibold text-foreground/60 flex items-center gap-2">
                 <Shield size={16} className="text-primary" />
                 The privacy-first OS for Web3 and AI agents
               </span>
@@ -140,16 +140,7 @@ export default function HeroSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight font-chakra">
-              <span 
-                className="gradient-text block"
-                style={{
-                  background: "linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary)) 50%, hsl(var(--foreground)) 100%)",
-                  WebkitBackgroundClip: "text",
-                  WebkitTextFillColor: "transparent",
-                  backgroundClip: "text",
-                  textShadow: "0 4px 20px rgba(var(--primary), 0.3)",
-                }}
-              >
+              <span className="text-foreground block">
                 Privacy at Your Fingertips
               </span>
             </h1>
@@ -157,7 +148,7 @@ export default function HeroSection() {
 
           {/* Description */}
           <motion.p
-            className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed"
+            className="text-xl md:text-2xl text-foreground/80 max-w-4xl mx-auto leading-relaxed"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
@@ -211,24 +202,24 @@ export default function HeroSection() {
 
           {/* Trust Indicators */}
           <motion.div
-            className="pt-16 flex flex-wrap justify-center items-center gap-8 opacity-60"
+            className="pt-16 flex flex-wrap justify-center items-center gap-8"
             initial={{ opacity: 0 }}
-            animate={{ opacity: 0.6 }}
+            animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 1 }}
           >
-            <div className="flex items-center gap-2 text-sm font-medium">
+            <div className="flex items-center gap-2 text-sm font-medium text-foreground/70">
               <Shield size={16} className="text-green-500" />
               Zero-Knowledge
             </div>
-            <div className="flex items-center gap-2 text-sm font-medium">
+            <div className="flex items-center gap-2 text-sm font-medium text-foreground/70">
               <Lock size={16} className="text-blue-500" />
               End-to-End Encrypted
             </div>
-            <div className="flex items-center gap-2 text-sm font-medium">
+            <div className="flex items-center gap-2 text-sm font-medium text-foreground/70">
               <Key size={16} className="text-purple-500" />
               Self-Sovereign Identity
             </div>
-            <div className="flex items-center gap-2 text-sm font-medium">
+            <div className="flex items-center gap-2 text-sm font-medium text-foreground/70">
               <Database size={16} className="text-cyan-500" />
               Decentralized Storage
             </div>
