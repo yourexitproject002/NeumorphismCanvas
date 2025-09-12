@@ -61,7 +61,7 @@ export default function Footer() {
               className="bg-primary text-primary-foreground px-8 py-4 rounded-lg neumorphic-hover font-semibold text-lg"
               data-testid="footer-early-access"
             >
-              Early Access
+              Launch App
             </Button>
           </motion.div>
         </motion.div>
@@ -79,11 +79,11 @@ export default function Footer() {
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
             <div className="w-8 h-8 bg-primary rounded-lg neumorphic-inset flex items-center justify-center">
-              <span className="text-white font-bold text-sm" data-testid="footer-logo">A</span>
+              <img src="@assets/LOGONOG BG OS (1)_1757665737872.png" alt="SentriOS" className="w-6 h-6" data-testid="footer-logo-image" />
             </div>
           </motion.div>
           <p className="text-sm text-muted-foreground font-chakra" data-testid="copyright">
-            AURALO® 2025.
+SentriOS® 2025.
           </p>
         </motion.div>
       </div>

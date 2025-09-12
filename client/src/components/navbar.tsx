@@ -30,9 +30,9 @@ export default function Navbar() {
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
             <div className="w-8 h-8 bg-primary rounded-lg neumorphic-inset flex items-center justify-center">
-              <span className="text-white font-bold text-sm" data-testid="logo-text">A</span>
+              <img src="@assets/LOGONOG BG OS (1)_1757665737872.png" alt="SentriOS" className="w-6 h-6" data-testid="logo-image" />
             </div>
-            <span className="text-xl font-bold text-foreground font-chakra" data-testid="brand-name">AURALO</span>
+            <span className="text-xl font-bold text-foreground font-chakra" data-testid="brand-name">SentriOS</span>
           </motion.div>
 
           {/* Desktop Navigation */}
@@ -67,7 +67,7 @@ export default function Navbar() {
               className="hidden md:block bg-primary text-primary-foreground px-6 py-3 rounded-lg neumorphic-hover font-semibold"
               data-testid="cta-early-access"
             >
-              Early Access
+              Launch App
             </Button>
           </motion.div>
 
@@ -111,7 +111,7 @@ export default function Navbar() {
             className="w-full bg-primary text-primary-foreground mt-4 rounded-lg neumorphic-hover font-semibold"
             data-testid="mobile-cta-early-access"
           >
-            Early Access
+            Launch App
           </Button>
         </motion.div>
       </div>
