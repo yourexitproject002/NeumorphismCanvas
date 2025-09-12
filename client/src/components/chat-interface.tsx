@@ -14,25 +14,25 @@ export default function ChatInterface() {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: '1',
-      text: 'Hot launches on Eth past 24H',
+      text: 'How can I improve my Web3 privacy?',
       sender: 'user',
       timestamp: new Date(Date.now() - 300000)
     },
     {
       id: '2',
-      text: 'Top 5 coins with volume spike past 1H\nNew posts on X about new launches',
+      text: 'Use SentriVPN for anonymous browsing\nEnable SentriAuth for secure identity management\nStore sensitive data in SentriVault',
       sender: 'ai',
       timestamp: new Date(Date.now() - 240000)
     },
     {
       id: '3',
-      text: 'Comprehensive technical analysis based on the current chart you\'re viewing',
+      text: 'What are the latest security threats I should know about?',
       sender: 'user',
       timestamp: new Date(Date.now() - 120000)
     },
     {
       id: '4',
-      text: 'Based on the chart, A breakout past $4100 for ETH is highly likely.',
+      text: 'Current threats include phishing attacks on DeFi protocols. Enable 2FA and use hardware wallets for maximum security.',
       sender: 'ai',
       timestamp: new Date(Date.now() - 60000)
     }
@@ -58,7 +58,7 @@ export default function ChatInterface() {
     setTimeout(() => {
       const aiResponse: Message = {
         id: (Date.now() + 1).toString(),
-        text: 'Analyzing current market conditions... Based on real-time data, I recommend monitoring these key indicators.',
+        text: 'Analyzing your privacy setup... I recommend enabling SentriVPN and reviewing your SentriAuth security settings for enhanced protection.',
         sender: 'ai',
         timestamp: new Date()
       };
@@ -100,7 +100,7 @@ export default function ChatInterface() {
               data-testid={`message-${message.sender}-${message.id}`}
             >
               <div className="text-xs text-muted-foreground mb-1">
-                {message.sender === 'user' ? 'You' : 'AI Copilot'}
+                {message.sender === 'user' ? 'You' : 'SentriOS Assistant'}
               </div>
               <div className="text-sm whitespace-pre-line">{message.text}</div>
             </motion.div>
@@ -117,7 +117,7 @@ export default function ChatInterface() {
               exit={{ opacity: 0, scale: 0.9 }}
               data-testid="typing-indicator"
             >
-              <div className="text-xs text-muted-foreground mb-1">AI Copilot</div>
+              <div className="text-xs text-muted-foreground mb-1">SentriOS Assistant</div>
               <div className="flex items-center space-x-1">
                 <div className="w-2 h-2 bg-primary rounded-full animate-bounce"></div>
                 <div className="w-2 h-2 bg-primary rounded-full animate-bounce" style={{ animationDelay: '0.1s' }}></div>
@@ -132,7 +132,7 @@ export default function ChatInterface() {
       <div className="flex space-x-2 pt-2 border-t border-border">
         <input 
           type="text" 
-          placeholder="Type a message" 
+          placeholder="Ask about privacy & security..." 
           value={inputValue}
           onChange={(e) => setInputValue(e.target.value)}
           onKeyPress={handleKeyPress}
