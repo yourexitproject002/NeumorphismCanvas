@@ -5,18 +5,18 @@ import { Shield, Lock, Key, Eye, Zap, Cloud, Globe, Cpu, Database, Wifi, Server,
 export default function HeroSection() {
   // Background animated icons for privacy/security theme
   const floatingIcons = [
-    { Icon: Shield, delay: 0, x: 10, y: 20, size: 24, color: "text-primary/30" },
-    { Icon: Lock, delay: 1, x: 80, y: 10, size: 20, color: "text-green-500/30" },
-    { Icon: Key, delay: 2, x: 20, y: 70, size: 18, color: "text-blue-500/30" },
-    { Icon: Eye, delay: 3, x: 90, y: 60, size: 22, color: "text-purple-500/30" },
-    { Icon: Zap, delay: 0.5, x: 60, y: 30, size: 16, color: "text-yellow-500/30" },
-    { Icon: Cloud, delay: 1.5, x: 30, y: 50, size: 20, color: "text-cyan-500/30" },
-    { Icon: Globe, delay: 2.5, x: 70, y: 80, size: 18, color: "text-indigo-500/30" },
-    { Icon: Cpu, delay: 4, x: 15, y: 40, size: 16, color: "text-red-500/30" },
-    { Icon: Database, delay: 4.5, x: 85, y: 35, size: 18, color: "text-teal-500/30" },
-    { Icon: Wifi, delay: 5, x: 45, y: 15, size: 16, color: "text-orange-500/30" },
-    { Icon: Server, delay: 5.5, x: 25, y: 85, size: 20, color: "text-pink-500/30" },
-    { Icon: AlertTriangle, delay: 6, x: 75, y: 25, size: 16, color: "text-amber-500/30" },
+    { Icon: Shield, delay: 0, x: 10, y: 20, size: 24, color: "text-red-500/30" },
+    { Icon: Lock, delay: 1, x: 80, y: 10, size: 20, color: "text-red-400/30" },
+    { Icon: Key, delay: 2, x: 20, y: 70, size: 18, color: "text-red-600/30" },
+    { Icon: Eye, delay: 3, x: 90, y: 60, size: 22, color: "text-red-500/30" },
+    { Icon: Zap, delay: 0.5, x: 60, y: 30, size: 16, color: "text-red-400/30" },
+    { Icon: Cloud, delay: 1.5, x: 30, y: 50, size: 20, color: "text-red-600/30" },
+    { Icon: Globe, delay: 2.5, x: 70, y: 80, size: 18, color: "text-red-500/30" },
+    { Icon: Cpu, delay: 4, x: 15, y: 40, size: 16, color: "text-red-400/30" },
+    { Icon: Database, delay: 4.5, x: 85, y: 35, size: 18, color: "text-red-600/30" },
+    { Icon: Wifi, delay: 5, x: 45, y: 15, size: 16, color: "text-red-500/30" },
+    { Icon: Server, delay: 5.5, x: 25, y: 85, size: 20, color: "text-red-400/30" },
+    { Icon: AlertTriangle, delay: 6, x: 75, y: 25, size: 16, color: "text-red-600/30" },
   ];
 
   return (
@@ -96,7 +96,7 @@ export default function HeroSection() {
         />
 
         <motion.div
-          className="absolute bottom-32 right-16 w-24 h-24 border-2 border-green-500/30 rounded-lg"
+          className="absolute bottom-32 right-16 w-24 h-24 border-2 border-red-500/30 rounded-lg"
           animate={{
             rotate: [0, -360],
             x: [0, 20, -20, 0],
@@ -108,7 +108,7 @@ export default function HeroSection() {
             ease: "easeInOut",
           }}
           style={{
-            background: "linear-gradient(135deg, transparent, rgba(34, 197, 94, 0.1))",
+            background: "linear-gradient(135deg, transparent, rgba(239, 68, 68, 0.1))",
             backdropFilter: "blur(5px)",
           }}
         />
