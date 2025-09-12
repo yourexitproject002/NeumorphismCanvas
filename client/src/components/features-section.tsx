@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { Mail, Cloud, Key, Shield, CheckCircle, CreditCard } from "lucide-react";
+import { Mail, Cloud, Key, Shield, CheckCircle, CreditCard, Lock, Database, Eye, Target, Cpu, Zap, Server, Globe, Wifi, AlertTriangle } from "lucide-react";
 
 export default function FeaturesSection() {
   const ref = useRef(null);
@@ -49,7 +49,7 @@ export default function FeaturesSection() {
             className="text-4xl md:text-5xl font-bold font-chakra"
             variants={itemVariants}
           >
-            Core <span className="gradient-text">Security Modules</span>
+            Core <span className="text-red-500">Security Modules</span>
           </motion.h2>
           <motion.p 
             className="text-xl text-muted-foreground max-w-3xl mx-auto"
@@ -77,22 +77,22 @@ export default function FeaturesSection() {
             {/* Features List */}
             <div className="space-y-4">
               {[
-                "End-to-End Encryption",
-                "Decentralized Storage", 
-                "Zero-Knowledge Architecture"
+                { text: "End-to-End Encryption", icon: Lock },
+                { text: "Decentralized Storage", icon: Database }, 
+                { text: "Zero-Knowledge Architecture", icon: Eye }
               ].map((feature, index) => (
                 <motion.div 
-                  key={feature}
+                  key={feature.text}
                   className="flex items-center space-x-3"
                   initial={{ opacity: 0, x: -20 }}
                   animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -20 }}
                   transition={{ duration: 0.5, delay: 0.6 + index * 0.1 }}
-                  data-testid={`feature-${feature.toLowerCase().replace(/\s+/g, '-')}`}
+                  data-testid={`feature-${feature.text.toLowerCase().replace(/\s+/g, '-')}`}
                 >
-                  <div className="w-6 h-6 bg-primary rounded-full flex items-center justify-center">
-                    <CheckCircle className="w-3 h-3 text-white" />
+                  <div className="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center shadow-lg">
+                    <feature.icon className="w-4 h-4 text-white" />
                   </div>
-                  <span className="font-medium">{feature}</span>
+                  <span className="font-medium">{feature.text}</span>
                 </motion.div>
               ))}
             </div>
@@ -119,49 +119,125 @@ export default function FeaturesSection() {
                       <div className="w-3 h-3 bg-yellow-400 rounded-full"></div>
                       <div className="w-3 h-3 bg-green-400 rounded-full"></div>
                     </div>
-                    <span className="text-white text-xs font-semibold">SENTRIOS MODULES</span>
+                    <span className="text-red-400 text-xs font-semibold">SENTRIOS MODULES</span>
                   </div>
                   
-                  {/* Market Data Grid */}
-                  <div className="grid grid-cols-2 gap-4 h-full">
+                  {/* Advanced 3D Privacy Modules with Particle Effects */}
+                  <div className="grid grid-cols-2 gap-4 h-full relative overflow-hidden">
+                    {/* Floating Privacy Particles */}
+                    {[...Array(8)].map((_, i) => (
+                      <motion.div
+                        key={i}
+                        className="absolute w-1 h-1 bg-red-400/60 rounded-full"
+                        style={{
+                          left: `${Math.random() * 100}%`,
+                          top: `${Math.random() * 100}%`,
+                        }}
+                        animate={{
+                          y: [-10, 10, -10],
+                          x: [-5, 5, -5],
+                          opacity: [0.3, 0.8, 0.3],
+                          scale: [0.8, 1.2, 0.8],
+                        }}
+                        transition={{
+                          duration: 3 + Math.random() * 2,
+                          repeat: Infinity,
+                          delay: Math.random() * 2,
+                        }}
+                      />
+                    ))}
+                    
                     <div className="space-y-2">
                       <motion.div 
-                        className="bg-gray-800 rounded p-2"
-                        initial={{ scale: 0.8, opacity: 0 }}
-                        animate={isInView ? { scale: 1, opacity: 1 } : { scale: 0.8, opacity: 0 }}
-                        transition={{ duration: 0.5, delay: 0.8 }}
+                        className="bg-gradient-to-br from-red-900/30 to-red-800/20 backdrop-blur-sm border border-red-500/30 rounded-lg p-3 relative"
+                        initial={{ scale: 0.8, opacity: 0, rotateY: -45 }}
+                        animate={isInView ? { scale: 1, opacity: 1, rotateY: 0 } : { scale: 0.8, opacity: 0, rotateY: -45 }}
+                        transition={{ duration: 0.8, delay: 0.8 }}
+                        whileHover={{ scale: 1.05, rotateY: 5 }}
                       >
-                        <div className="text-green-400 text-xs font-semibold mb-1">SENTRIVAULT</div>
-                        <div className="text-white text-xs">Assets secured with encryption</div>
+                        <div className="flex items-center gap-2 mb-2">
+                          <motion.div
+                            animate={{ rotate: [0, 360] }}
+                            transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
+                          >
+                            <Shield className="w-4 h-4 text-red-400" />
+                          </motion.div>
+                          <div className="text-red-400 text-xs font-semibold">SENTRIVAULT</div>
+                        </div>
+                        <div className="text-white text-xs">Zero-knowledge asset protection</div>
                       </motion.div>
+                      
                       <motion.div 
-                        className="bg-gray-800 rounded p-2"
-                        initial={{ scale: 0.8, opacity: 0 }}
-                        animate={isInView ? { scale: 1, opacity: 1 } : { scale: 0.8, opacity: 0 }}
-                        transition={{ duration: 0.5, delay: 1.0 }}
+                        className="bg-gradient-to-br from-red-900/30 to-red-800/20 backdrop-blur-sm border border-red-500/30 rounded-lg p-3 relative"
+                        initial={{ scale: 0.8, opacity: 0, rotateY: 45 }}
+                        animate={isInView ? { scale: 1, opacity: 1, rotateY: 0 } : { scale: 0.8, opacity: 0, rotateY: 45 }}
+                        transition={{ duration: 0.8, delay: 1.0 }}
+                        whileHover={{ scale: 1.05, rotateY: -5 }}
                       >
-                        <div className="text-yellow-400 text-xs font-semibold mb-1">SENTRIVPN</div>
-                        <div className="text-white text-xs">Anonymous connection active</div>
+                        <div className="flex items-center gap-2 mb-2">
+                          <motion.div
+                            animate={{ scale: [1, 1.2, 1] }}
+                            transition={{ duration: 2, repeat: Infinity }}
+                          >
+                            <Wifi className="w-4 h-4 text-red-400" />
+                          </motion.div>
+                          <div className="text-red-400 text-xs font-semibold">SENTRIVPN</div>
+                        </div>
+                        <div className="text-white text-xs">Decentralized anonymity layer</div>
                       </motion.div>
                     </div>
+                    
                     <motion.div 
-                      className="bg-gray-800 rounded p-2"
-                      initial={{ scale: 0.8, opacity: 0 }}
-                      animate={isInView ? { scale: 1, opacity: 1 } : { scale: 0.8, opacity: 0 }}
-                      transition={{ duration: 0.5, delay: 1.2 }}
+                      className="bg-gradient-to-br from-red-900/30 to-red-800/20 backdrop-blur-sm border border-red-500/30 rounded-lg p-3 relative overflow-hidden"
+                      initial={{ scale: 0.8, opacity: 0, rotateX: 45 }}
+                      animate={isInView ? { scale: 1, opacity: 1, rotateX: 0 } : { scale: 0.8, opacity: 0, rotateX: 45 }}
+                      transition={{ duration: 0.8, delay: 1.2 }}
+                      whileHover={{ scale: 1.05, rotateX: -5 }}
                     >
-                      <div className="text-blue-400 text-xs font-semibold mb-1">PRIVACY MONITOR</div>
+                      <div className="flex items-center gap-2 mb-2">
+                        <motion.div
+                          animate={{ rotateY: [0, 180, 360] }}
+                          transition={{ duration: 3, repeat: Infinity }}
+                        >
+                          <Eye className="w-4 h-4 text-red-400" />
+                        </motion.div>
+                        <div className="text-red-400 text-xs font-semibold">PRIVACY MONITOR</div>
+                      </div>
                       <div className="h-16 relative">
+                        {/* 3D Privacy Network Visualization */}
                         <svg viewBox="0 0 100 60" className="w-full h-full">
+                          <defs>
+                            <filter id="glow">
+                              <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                              <feMerge> 
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                              </feMerge>
+                            </filter>
+                          </defs>
                           <motion.polyline 
-                            points="0,50 25,40 50,45 75,25 100,20" 
+                            points="0,50 25,30 50,35 75,15 100,10" 
                             fill="none" 
-                            stroke="#f25446" 
+                            stroke="#ef4444" 
                             strokeWidth="2"
-                            initial={{ pathLength: 0 }}
-                            animate={isInView ? { pathLength: 1 } : { pathLength: 0 }}
+                            filter="url(#glow)"
+                            initial={{ pathLength: 0, opacity: 0 }}
+                            animate={isInView ? { pathLength: 1, opacity: 1 } : { pathLength: 0, opacity: 0 }}
                             transition={{ duration: 2, delay: 1.4 }}
                           />
+                          {/* Animated dots along the path */}
+                          {[0, 25, 50, 75, 100].map((x, i) => (
+                            <motion.circle
+                              key={i}
+                              cx={x}
+                              cy={50 - (x * 0.4)}
+                              r="2"
+                              fill="#ef4444"
+                              initial={{ scale: 0, opacity: 0 }}
+                              animate={isInView ? { scale: [0, 1.5, 1], opacity: [0, 1, 0.8] } : { scale: 0, opacity: 0 }}
+                              transition={{ duration: 0.8, delay: 1.6 + i * 0.2, repeat: Infinity, repeatDelay: 2 }}
+                            />
+                          ))}
                         </svg>
                       </div>
                     </motion.div>
@@ -197,25 +273,62 @@ export default function FeaturesSection() {
               {/* Plugin Grid */}
               <div className="grid grid-cols-3 gap-4">
                 {[
-                  { name: "SentriMail", color: "bg-primary", icon: <Mail size={16} /> },
-                  { name: "SentriCloud", color: "bg-blue-500", icon: <Cloud size={16} /> },
-                  { name: "SentriKey", color: "bg-green-500", icon: <Key size={16} /> },
-                  { name: "SentriVPN", color: "bg-purple-500", icon: <Shield size={16} /> },
-                  { name: "SentriAuth", color: "bg-yellow-500", icon: <CheckCircle size={16} /> },
-                  { name: "SentriPay", color: "bg-red-500", icon: <CreditCard size={16} /> }
+                  { name: "SentriMail", color: "bg-red-500", icon: <Mail size={16} /> },
+                  { name: "SentriCloud", color: "bg-red-400", icon: <Cloud size={16} /> },
+                  { name: "SentriKey", color: "bg-red-600", icon: <Key size={16} /> },
+                  { name: "SentriVPN", color: "bg-red-500", icon: <Shield size={16} /> },
+                  { name: "SentriAuth", color: "bg-red-400", icon: <CheckCircle size={16} /> },
+                  { name: "SentriPay", color: "bg-red-600", icon: <CreditCard size={16} /> }
                 ].map((plugin, index) => (
                   <motion.div
                     key={plugin.name}
-                    className="neumorphic-inset rounded-lg p-4 text-center"
-                    initial={{ scale: 0.8, opacity: 0 }}
-                    animate={isInView ? { scale: 1, opacity: 1 } : { scale: 0.8, opacity: 0 }}
-                    transition={{ duration: 0.4, delay: 1.0 + index * 0.1 }}
-                    whileHover={{ scale: 1.1 }}
+                    className="neumorphic-inset rounded-lg p-4 text-center relative overflow-hidden"
+                    initial={{ scale: 0.8, opacity: 0, rotateY: -90 }}
+                    animate={isInView ? { scale: 1, opacity: 1, rotateY: 0 } : { scale: 0.8, opacity: 0, rotateY: -90 }}
+                    transition={{ duration: 0.6, delay: 1.0 + index * 0.15 }}
+                    whileHover={{ scale: 1.1, rotateY: 5, rotateX: 5 }}
                     data-testid={`plugin-${plugin.name.toLowerCase().replace(/\s+/g, '-')}`}
                   >
-                    <div className={`w-8 h-8 ${plugin.color} rounded-lg mx-auto mb-2 flex items-center justify-center text-white`}>
+                    {/* Particle Effects */}
+                    <motion.div
+                      className="absolute top-0 left-0 w-full h-full pointer-events-none"
+                      initial={{ opacity: 0 }}
+                      whileHover={{ opacity: 1 }}
+                    >
+                      {[...Array(3)].map((_, i) => (
+                        <motion.div
+                          key={i}
+                          className="absolute w-1 h-1 bg-red-300/50 rounded-full"
+                          style={{
+                            left: `${20 + i * 30}%`,
+                            top: `${20 + i * 20}%`,
+                          }}
+                          animate={{
+                            y: [-5, 5, -5],
+                            opacity: [0.3, 0.8, 0.3],
+                          }}
+                          transition={{
+                            duration: 1.5 + i * 0.5,
+                            repeat: Infinity,
+                            delay: i * 0.3,
+                          }}
+                        />
+                      ))}
+                    </motion.div>
+                    
+                    <motion.div 
+                      className={`w-8 h-8 ${plugin.color} rounded-lg mx-auto mb-2 flex items-center justify-center text-white shadow-lg`}
+                      animate={{
+                        boxShadow: [
+                          "0 4px 20px rgba(239, 68, 68, 0.3)",
+                          "0 8px 30px rgba(239, 68, 68, 0.5)", 
+                          "0 4px 20px rgba(239, 68, 68, 0.3)"
+                        ]
+                      }}
+                      transition={{ duration: 2, repeat: Infinity }}
+                    >
                       {plugin.icon}
-                    </div>
+                    </motion.div>
                     <span className="text-xs font-semibold">{plugin.name}</span>
                   </motion.div>
                 ))}
@@ -233,22 +346,22 @@ export default function FeaturesSection() {
             </p>
             <div className="space-y-4">
               {[
-                "Military-grade encryption",
-                "Decentralized architecture",
-                "AI-agent integration"
+                { text: "Military-grade encryption", icon: Shield },
+                { text: "Decentralized architecture", icon: Globe },
+                { text: "AI-agent integration", icon: Cpu }
               ].map((feature, index) => (
                 <motion.div 
-                  key={feature}
+                  key={feature.text}
                   className="flex items-center space-x-3"
                   initial={{ opacity: 0, x: 20 }}
                   animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 20 }}
                   transition={{ duration: 0.5, delay: 0.6 + index * 0.1 }}
-                  data-testid={`plugin-feature-${feature.toLowerCase().replace(/\s+/g, '-')}`}
+                  data-testid={`plugin-feature-${feature.text.toLowerCase().replace(/\s+/g, '-')}`}
                 >
-                  <div className="w-6 h-6 bg-primary rounded-full flex items-center justify-center">
-                    <CheckCircle className="w-3 h-3 text-white" />
+                  <div className="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center shadow-lg">
+                    <feature.icon className="w-4 h-4 text-white" />
                   </div>
-                  <span className="font-medium">{feature}</span>
+                  <span className="font-medium">{feature.text}</span>
                 </motion.div>
               ))}
             </div>
