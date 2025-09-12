@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { Brain, Zap, Settings } from "lucide-react";
+import { Shield, Lock, Brain, Globe } from "lucide-react";
 
 export default function AboutSection() {
   const ref = useRef(null);
@@ -49,13 +49,13 @@ export default function AboutSection() {
             className="text-4xl md:text-5xl font-bold gradient-text font-chakra"
             variants={itemVariants}
           >
-            About Auralo
+            About SentriOS
           </motion.h2>
           <motion.p 
             className="text-xl text-muted-foreground max-w-3xl mx-auto"
             variants={itemVariants}
           >
-            Your real-time AI co-pilot for Web3. Track sentiment, spot new tokens, and get actionable trading intelligence - all in one live overlay.
+            SentriOS is not just another Web3 tool — it's a complete operating system for the decentralized era. Our mission: build a privacy-first, AI-ready ecosystem where individuals and autonomous agents can interact without fear of surveillance, censorship, or centralized control.
           </motion.p>
         </motion.div>
 
@@ -79,15 +79,15 @@ export default function AboutSection() {
           >
             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
               <div className="w-8 h-8 bg-primary rounded-lg animate-pulse-3d">
-                <Brain className="w-full h-full p-1 text-white" />
+                <Shield className="w-full h-full p-1 text-white" />
               </div>
             </div>
-            <h3 className="text-xl font-bold font-chakra">Real-Time Market Intel</h3>
+            <h3 className="text-xl font-bold font-chakra">Secure Data Ownership</h3>
             <p className="text-muted-foreground">
-              Get instant updates on sentiment shifts, whale moves, and token launches. Stay ahead of every trend with AI-curated alerts.
+              Your identity, data, and digital assets remain completely under your control with military-grade encryption.
             </p>
             <div className="pt-4">
-              <span className="text-sm font-semibold text-primary">+80% Analysis time</span>
+              <span className="text-sm font-semibold text-primary">100% Privacy Control</span>
             </div>
           </motion.div>
 
@@ -105,15 +105,15 @@ export default function AboutSection() {
           >
             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
               <div className="w-8 h-8 bg-gradient-to-br from-primary to-black rounded-lg">
-                <Zap className="w-full h-full p-1 text-white" />
+                <Lock className="w-full h-full p-1 text-white" />
               </div>
             </div>
-            <h3 className="text-xl font-bold font-chakra">AI-Guided Decision Making</h3>
+            <h3 className="text-xl font-bold font-chakra">Private Communication</h3>
             <p className="text-muted-foreground">
-              Let AI filter noise and highlight high-impact signals so you can trade with context, not guesswork.
+              End-to-end encrypted messaging, emails, and file sharing that protects your privacy from surveillance.
             </p>
             <div className="pt-4">
-              <span className="text-sm font-semibold text-primary">-10% loss of time</span>
+              <span className="text-sm font-semibold text-primary">Zero Data Leaks</span>
             </div>
           </motion.div>
 
@@ -131,12 +131,12 @@ export default function AboutSection() {
           >
             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto perspective-1000">
               <div className="w-8 h-8 bg-primary rounded-lg preserve-3d animate-rotate-3d">
-                <Settings className="w-full h-full p-1 text-white" />
+                <Brain className="w-full h-full p-1 text-white" />
               </div>
             </div>
-            <h3 className="text-xl font-bold font-chakra">Customizable HUD Overlays</h3>
+            <h3 className="text-xl font-bold font-chakra">AI-Native Integration</h3>
             <p className="text-muted-foreground">
-              Tailor your trading view with plugins, APIs, and workflows - your HUD evolves as markets change.
+              Designed for both humans and intelligent agents to thrive within Web3 ecosystems seamlessly.
             </p>
             <div className="pt-4">
               <div className="flex items-center justify-center space-x-4">
@@ -155,11 +155,11 @@ export default function AboutSection() {
           transition={{ duration: 0.6, delay: 0.8 }}
         >
           {[
-            "Personalized Layouts",
-            "Smart Technical Analysis", 
-            "New Token Radar",
-            "Modular Plugin System",
-            "Risk Management"
+            "Military-Grade Encryption",
+            "Decentralized Architecture", 
+            "AI Agent Ready",
+            "Web2-Web3 Bridge",
+            "Privacy First"
           ].map((tag, index) => (
             <motion.span
               key={tag}
