@@ -32,37 +32,49 @@ export default function RoadmapSection() {
 
   const roadmapItems = [
     {
-      quarter: "Q3 2025",
-      title: "Foundation & Core Features", 
-      description: "Launch of basic HUD overlay with real-time market data, sentiment analysis, and customizable layout system.",
+      phase: "Phase 1",
+      title: "Foundation", 
+      description: "Core security infrastructure with essential privacy modules. Establish the foundational layer for decentralized identity and secure communication.",
       features: [
-        "Real-time data feeds",
-        "Sentiment tracking", 
-        "Basic AI insights"
+        "SentriVault & SentriKey",
+        "SentriAuth & SentriMail", 
+        "Basic privacy dashboard"
       ],
       status: "completed",
       position: "left"
     },
     {
-      quarter: "Q4 2025",
-      title: "Smart Execution & Plugin Store",
-      description: "Integration of AI-assisted trade execution directly from the HUD. Launch of the Auralo Plugin Store, enabling third-party tools and custom AI modules for traders.",
-      progress: 20,
-      plugins: 10,
+      phase: "Phase 2",
+      title: "Expansion",
+      description: "Advanced privacy modules rollout with AI-powered security features. Integration of SentriVPN, SentriCloud, and enhanced threat detection.",
+      progress: 65,
+      modules: 8,
       status: "in-progress",
       position: "right"
     },
     {
-      quarter: "Q1 2026", 
-      title: "Advanced AI & Cross-Chain",
-      description: "Enhanced AI copilot with predictive analytics, cross-chain support for multi-ecosystem trading, and advanced risk management tools.",
+      phase: "Phase 3", 
+      title: "Ecosystem",
+      description: "Developer platform launch with SDK for third-party privacy tools. Integration marketplace for Web3 and AI agent security extensions.",
       features: [
-        "Predictive AI models",
-        "Cross-chain integration",
-        "Advanced risk tools"
+        "Developer SDK",
+        "Privacy marketplace",
+        "Agent integrations"
       ],
       status: "planned",
       position: "left"
+    },
+    {
+      phase: "Phase 4",
+      title: "Decentralized Future",
+      description: "Full decentralization with blockchain-based identity verification, zero-knowledge protocols, and autonomous security governance.",
+      features: [
+        "Zero-knowledge protocols",
+        "Blockchain identity",
+        "Autonomous governance"
+      ],
+      status: "planned",
+      position: "right"
     }
   ];
 
@@ -85,7 +97,7 @@ export default function RoadmapSection() {
             className="text-4xl md:text-5xl font-bold gradient-text font-chakra"
             variants={itemVariants}
           >
-            Development Timeline
+            SentriOS <span className="gradient-text">Roadmap</span>
           </motion.h2>
         </motion.div>
 
@@ -109,10 +121,10 @@ export default function RoadmapSection() {
           >
             {roadmapItems.map((item, index) => (
               <motion.div 
-                key={item.quarter}
+                key={item.phase}
                 className="relative"
                 variants={itemVariants}
-                data-testid={`roadmap-${item.quarter.toLowerCase().replace(/\s+/g, '-')}`}
+                data-testid={`roadmap-${item.phase.toLowerCase().replace(/\s+/g, '-')}`}
               >
                 {/* Timeline Dot */}
                 <motion.div 
@@ -145,7 +157,7 @@ export default function RoadmapSection() {
                         transition={{ type: "spring", stiffness: 300, damping: 30 }}
                       >
                         <div className="inline-block neumorphic px-4 py-1 rounded-full">
-                          <span className="text-sm font-semibold text-muted-foreground">{item.quarter}</span>
+                          <span className="text-sm font-semibold text-muted-foreground">{item.phase}</span>
                         </div>
                         <h3 className="text-xl font-bold font-chakra">{item.title}</h3>
                         <p className="text-muted-foreground">{item.description}</p>
@@ -179,12 +191,12 @@ export default function RoadmapSection() {
                         transition={{ type: "spring", stiffness: 300, damping: 30 }}
                       >
                         <div className="inline-block neumorphic px-4 py-1 rounded-full">
-                          <span className="text-sm font-semibold text-muted-foreground">{item.quarter}</span>
+                          <span className="text-sm font-semibold text-muted-foreground">{item.phase}</span>
                         </div>
                         <h3 className="text-xl font-bold font-chakra">{item.title}</h3>
                         <p className="text-muted-foreground">{item.description}</p>
                         
-                        {/* Progress Card for Q4 2025 */}
+                        {/* Progress Card for Phase 2 */}
                         {item.progress && (
                           <motion.div 
                             className="neumorphic rounded-xl p-6 space-y-4"
@@ -193,11 +205,11 @@ export default function RoadmapSection() {
                             transition={{ duration: 0.6, delay: 1.0 + index * 0.2 }}
                           >
                             <div className="flex items-center justify-between">
-                              <span className="font-semibold">Q4 2025 Smart Execution & Plugin Store</span>
-                              <span className="text-sm font-semibold">02</span>
+                              <span className="font-semibold">{item.phase} {item.title}</span>
+                              <span className="text-sm font-semibold">{item.phase.split(' ')[1]}</span>
                             </div>
                             <p className="text-sm text-muted-foreground">
-                              Integration of AI-assisted trade execution directly from the HUD. Launch of the Auralo Plugin Store, enabling third-party tools and custom AI modules for traders.
+                              Advanced privacy modules rollout with AI-powered security features. Integration of SentriVPN, SentriCloud, and enhanced threat detection systems.
                             </p>
                             <div className="grid grid-cols-2 gap-4">
                               <div className="text-center">
@@ -218,9 +230,9 @@ export default function RoadmapSection() {
                                   animate={isInView ? { scale: 1 } : { scale: 0 }}
                                   transition={{ duration: 0.5, delay: 1.6 + index * 0.2 }}
                                 >
-                                  {item.plugins}
+                                  {item.modules}
                                 </motion.div>
-                                <div className="text-sm text-muted-foreground">Plug Ins</div>
+                                <div className="text-sm text-muted-foreground">Modules</div>
                               </div>
                             </div>
                           </motion.div>
