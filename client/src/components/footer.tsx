@@ -79,7 +79,7 @@ export default function Footer() {
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
             <div className="w-8 h-8 bg-transparent rounded-lg flex items-center justify-center">
-              <img src="/attached_assets/SentriOS-Logo_1757669667551.png" alt="SentriOS" className="w-8 h-8" data-testid="footer-logo-image" />
+              <img src="/attached_assets/SentriOS-Logo_1757669915312.png" alt="SentriOS" className="w-8 h-8" data-testid="footer-logo-image" />
             </div>
           </motion.div>
           <p className="text-sm text-muted-foreground font-chakra" data-testid="copyright">
