@@ -77,10 +77,21 @@ export default function AboutSection() {
             transition={{ type: "spring", stiffness: 300, damping: 30 }}
             data-testid="feature-market-intel"
           >
-            <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
-              <div className="w-8 h-8 bg-primary rounded-lg animate-pulse-3d">
+            <div className="w-16 h-16 bg-red-500/10 rounded-full flex items-center justify-center mx-auto">
+              <motion.div 
+                className="w-8 h-8 bg-red-500 rounded-lg"
+                animate={{
+                  rotateY: [0, 360],
+                  scale: [1, 1.1, 1],
+                }}
+                transition={{
+                  duration: 3,
+                  repeat: Infinity,
+                  ease: "easeInOut"
+                }}
+              >
                 <Shield className="w-full h-full p-1 text-white" />
-              </div>
+              </motion.div>
             </div>
             <h3 className="text-xl font-bold font-chakra">Secure Data Ownership</h3>
             <p className="text-muted-foreground">
@@ -103,10 +114,25 @@ export default function AboutSection() {
             transition={{ type: "spring", stiffness: 300, damping: 30 }}
             data-testid="feature-ai-decisions"
           >
-            <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
-              <div className="w-8 h-8 bg-gradient-to-br from-primary to-black rounded-lg">
+            <div className="w-16 h-16 bg-red-500/10 rounded-full flex items-center justify-center mx-auto">
+              <motion.div 
+                className="w-8 h-8 bg-red-500 rounded-lg"
+                animate={{
+                  rotateX: [0, 180, 360],
+                  boxShadow: [
+                    "0 4px 20px rgba(239, 68, 68, 0.3)",
+                    "0 8px 30px rgba(239, 68, 68, 0.6)",
+                    "0 4px 20px rgba(239, 68, 68, 0.3)"
+                  ]
+                }}
+                transition={{
+                  duration: 4,
+                  repeat: Infinity,
+                  ease: "easeInOut"
+                }}
+              >
                 <Lock className="w-full h-full p-1 text-white" />
-              </div>
+              </motion.div>
             </div>
             <h3 className="text-xl font-bold font-chakra">Private Communication</h3>
             <p className="text-muted-foreground">
@@ -129,10 +155,22 @@ export default function AboutSection() {
             transition={{ type: "spring", stiffness: 300, damping: 30 }}
             data-testid="feature-customizable-hud"
           >
-            <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto perspective-1000">
-              <div className="w-8 h-8 bg-primary rounded-lg preserve-3d animate-rotate-3d">
+            <div className="w-16 h-16 bg-red-500/10 rounded-full flex items-center justify-center mx-auto">
+              <motion.div 
+                className="w-8 h-8 bg-red-500 rounded-lg"
+                animate={{
+                  rotateZ: [0, 360],
+                  scale: [1, 1.2, 1],
+                  rotateX: [0, 15, -15, 0]
+                }}
+                transition={{
+                  duration: 5,
+                  repeat: Infinity,
+                  ease: "easeInOut"
+                }}
+              >
                 <Brain className="w-full h-full p-1 text-white" />
-              </div>
+              </motion.div>
             </div>
             <h3 className="text-xl font-bold font-chakra">AI-Native Integration</h3>
             <p className="text-muted-foreground">

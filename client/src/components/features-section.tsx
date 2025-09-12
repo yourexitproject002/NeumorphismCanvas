@@ -89,9 +89,20 @@ export default function FeaturesSection() {
                   transition={{ duration: 0.5, delay: 0.6 + index * 0.1 }}
                   data-testid={`feature-${feature.text.toLowerCase().replace(/\s+/g, '-')}`}
                 >
-                  <div className="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center shadow-lg">
+                  <motion.div 
+                    className="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center shadow-lg"
+                    animate={{
+                      rotate: [0, 360],
+                      scale: [1, 1.1, 1]
+                    }}
+                    transition={{
+                      duration: 3 + index * 0.5,
+                      repeat: Infinity,
+                      ease: "easeInOut"
+                    }}
+                  >
                     <feature.icon className="w-4 h-4 text-white" />
-                  </div>
+                  </motion.div>
                   <span className="font-medium">{feature.text}</span>
                 </motion.div>
               ))}
@@ -358,9 +369,20 @@ export default function FeaturesSection() {
                   transition={{ duration: 0.5, delay: 0.6 + index * 0.1 }}
                   data-testid={`plugin-feature-${feature.text.toLowerCase().replace(/\s+/g, '-')}`}
                 >
-                  <div className="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center shadow-lg">
+                  <motion.div 
+                    className="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center shadow-lg"
+                    animate={{
+                      rotate: [0, 360],
+                      scale: [1, 1.1, 1]
+                    }}
+                    transition={{
+                      duration: 3 + index * 0.5,
+                      repeat: Infinity,
+                      ease: "easeInOut"
+                    }}
+                  >
                     <feature.icon className="w-4 h-4 text-white" />
-                  </div>
+                  </motion.div>
                   <span className="font-medium">{feature.text}</span>
                 </motion.div>
               ))}
