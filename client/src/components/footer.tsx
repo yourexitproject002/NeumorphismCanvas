@@ -2,7 +2,13 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { Button } from "@/components/ui/button";
-import { Twitter, MessageCircle, Settings, FileText, Shield } from "lucide-react";
+import {
+  Twitter,
+  MessageCircle,
+  Settings,
+  FileText,
+  Shield,
+} from "lucide-react";
 
 export default function Footer() {
   const ref = useRef(null);
@@ -11,7 +17,7 @@ export default function Footer() {
   const socialLinks = [
     {
       icon: <Twitter size={20} />,
-      href: "http://x.com/SentriOS",
+      href: "http://x.com/Sentri_OS",
       label: "X / Twitter",
       testId: "social-twitter",
     },
@@ -88,7 +94,10 @@ export default function Footer() {
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
             <div className="w-8 h-8 bg-red-500 rounded-lg flex items-center justify-center">
-              <Shield className="w-5 h-5 text-white" data-testid="footer-logo-image" />
+              <Shield
+                className="w-5 h-5 text-white"
+                data-testid="footer-logo-image"
+              />
             </div>
           </motion.div>
           <p
