@@ -30,7 +30,7 @@ export default function Navbar() {
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
             <div className="w-8 h-8 bg-primary rounded-lg neumorphic-inset flex items-center justify-center">
-              <img src="@assets/LOGONOG BG OS (1)_1757665737872.png" alt="SentriOS" className="w-6 h-6" data-testid="logo-image" />
+              <span className="text-white font-bold text-sm">S</span>
             </div>
             <span className="text-xl font-bold text-foreground font-chakra" data-testid="brand-name">SentriOS</span>
           </motion.div>
@@ -42,7 +42,6 @@ export default function Navbar() {
               { name: 'About', id: 'about' },
               { name: 'Features', id: 'features' },
               { name: 'Roadmap', id: 'roadmap' },
-              { name: 'Docs', id: 'docs' },
               { name: 'Socials', id: 'socials' }
             ].map((item) => (
               <motion.button
@@ -94,7 +93,6 @@ export default function Navbar() {
             { name: 'About', id: 'about' },
             { name: 'Features', id: 'features' },
             { name: 'Roadmap', id: 'roadmap' },
-            { name: 'Docs', id: 'docs' },
             { name: 'Socials', id: 'socials' }
           ].map((item) => (
             <motion.button
