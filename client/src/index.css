@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(0, 0%, 0%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(0, 0%, 0%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(0, 0%, 0%);
+  --primary: hsl(6, 88%, 57%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(0, 0%, 96%);
+  --secondary-foreground: hsl(0, 0%, 9%);
+  --muted: hsl(0, 0%, 96%);
+  --muted-foreground: hsl(0, 0%, 45%);
+  --accent: hsl(0, 0%, 96%);
+  --accent-foreground: hsl(0, 0%, 9%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --border: hsl(0, 0%, 90%);
+  --input: hsl(0, 0%, 90%);
+  --ring: hsl(6, 88%, 57%);
+  --radius: 12px;
+  --font-sans: 'Chakra Petch', monospace;
+  
+  /* Neumorphic shadow variables */
+  --neu-shadow-light: hsl(0, 0%, 100%);
+  --neu-shadow-dark: hsl(6, 88%, 57%, 0.1);
+}
+
+.dark {
+  --background: hsl(0, 0%, 0%);
+  --foreground: hsl(0, 0%, 100%);
+  --card: hsl(0, 0%, 0%);
+  --card-foreground: hsl(0, 0%, 100%);
+  --popover: hsl(0, 0%, 0%);
+  --popover-foreground: hsl(0, 0%, 100%);
+  --primary: hsl(6, 88%, 57%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(0, 0%, 4%);
+  --secondary-foreground: hsl(0, 0%, 91%);
+  --muted: hsl(0, 0%, 4%);
+  --muted-foreground: hsl(0, 0%, 55%);
+  --accent: hsl(0, 0%, 4%);
+  --accent-foreground: hsl(0, 0%, 91%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --border: hsl(0, 0%, 10%);
+  --input: hsl(0, 0%, 10%);
+  --ring: hsl(6, 88%, 57%);
+  
+  /* Dark mode neumorphic shadows */
+  --neu-shadow-light: hsl(0, 0%, 5%);
+  --neu-shadow-dark: hsl(0, 0%, 0%);
+}
+
+@layer base {
+  * {
+    @apply border-border font-chakra;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased overflow-x-hidden;
+    font-family: 'Chakra Petch', monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Neumorphic styles */
+  .neumorphic {
+    background: var(--background);
+    box-shadow: 
+      20px 20px 40px var(--neu-shadow-dark),
+      -20px -20px 40px var(--neu-shadow-light),
+      inset 0 0 0 rgba(242, 84, 70, 0.05);
+    border: 1px solid rgba(242, 84, 70, 0.05);
+  }
+
+  .neumorphic-inset {
+    background: var(--background);
+    box-shadow: 
+      inset 10px 10px 20px var(--neu-shadow-dark),
+      inset -10px -10px 20px var(--neu-shadow-light);
+  }
+
+  .neumorphic-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .neumorphic-hover:hover {
+    transform: translateY(-8px) rotateX(5deg);
+    box-shadow: 
+      25px 25px 50px rgba(242, 84, 70, 0.15),
+      -25px -25px 50px var(--neu-shadow-light),
+      0 20px 40px rgba(242, 84, 70, 0.2);
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #f25446, #000000);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glass-morphism {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--background);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(6, 88%, 47%);
+  }
+}
+
+@layer utilities {
+  .font-chakra {
+    font-family: 'Chakra Petch', monospace;
+  }
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% { 
+    transform: translateY(0px) rotateX(0deg); 
+  }
+  50% { 
+    transform: translateY(-20px) rotateX(5deg); 
+  }
+}
+
+@keyframes pulse-3d {
+  0%, 100% { 
+    box-shadow: 
+      20px 20px 40px var(--neu-shadow-dark),
+      -20px -20px 40px var(--neu-shadow-light);
+  }
+  50% { 
+    box-shadow: 
+      25px 25px 50px rgba(242, 84, 70, 0.2),
+      -25px -25px 50px var(--neu-shadow-light);
+  }
+}
+
+@keyframes rotate-3d {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-3d {
+  animation: pulse-3d 2s ease-in-out infinite;
+}
+
+.animate-rotate-3d {
+  animation: rotate-3d 20s linear infinite;
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 3s ease infinite;
+}
+
+.chat-bubble {
+  animation: float 3s ease-in-out infinite;
+}
+
+.chat-bubble:nth-child(2) {
+  animation-delay: -1s;
+}
+
+.chat-bubble:nth-child(3) {
+  animation-delay: -2s;
+}
