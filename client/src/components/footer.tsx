@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { Button } from "@/components/ui/button";
-import { Twitter, MessageCircle, Settings, FileText } from "lucide-react";
+import { Twitter, MessageCircle, Settings, FileText, Shield } from "lucide-react";
 
 export default function Footer() {
   const ref = useRef(null);
@@ -97,13 +97,8 @@ export default function Footer() {
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
-            <div className="w-8 h-8 bg-transparent rounded-lg flex items-center justify-center">
-              <img
-                src="@assets/SentriOS-Logo_1757670167076.png"
-                alt="SentriOS"
-                className="w-8 h-8"
-                data-testid="footer-logo-image"
-              />
+            <div className="w-8 h-8 bg-red-500 rounded-lg flex items-center justify-center">
+              <Shield className="w-5 h-5 text-white" data-testid="footer-logo-image" />
             </div>
           </motion.div>
           <p
