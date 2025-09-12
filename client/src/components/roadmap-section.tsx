@@ -5,7 +5,7 @@ import { Shield, Key, Eye, Archive, Wifi, Users, Globe, Zap } from "lucide-react
 
 export default function RoadmapSection() {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, amount: 0.2 });
+  const isInView = useInView(ref, { once: true, amount: 0.1, margin: "0px 0px -100px 0px" });
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -150,13 +150,11 @@ SentriOS <span className="gradient-text">Development Roadmap</span>
               <motion.div 
                 className="neumorphic rounded-3xl overflow-hidden"
                 whileHover={{ 
-                  scale: 1.02,
-                  rotateY: 2,
-                  rotateX: 1
+                  scale: 1.01
                 }}
                 transition={{ type: "spring", stiffness: 300, damping: 30 }}
               >
-                <div className="grid lg:grid-cols-2 gap-0 items-center min-h-[400px]">
+                <div className="grid lg:grid-cols-2 gap-0 items-center min-h-[320px] md:min-h-[400px]">
                   {/* Device Mockup */}
                   <motion.div 
                     className="relative bg-gradient-to-br from-gray-900 via-black to-gray-800 p-8 lg:p-12 h-full flex items-center justify-center order-2 lg:order-1"
@@ -164,35 +162,36 @@ SentriOS <span className="gradient-text">Development Roadmap</span>
                     animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -50 }}
                     transition={{ duration: 0.8, delay: 0.2 + index * 0.1 }}
                   >
-                    {/* Floating Particles */}
-                    {[...Array(6)].map((_, i) => (
-                      <motion.div
-                        key={i}
-                        className="absolute w-1 h-1 bg-red-400/40 rounded-full"
-                        style={{
-                          left: `${20 + Math.random() * 60}%`,
-                          top: `${20 + Math.random() * 60}%`,
-                        }}
-                        animate={{
-                          y: [-8, 8, -8],
-                          opacity: [0.2, 0.6, 0.2],
-                          scale: [0.5, 1, 0.5]
-                        }}
-                        transition={{
-                          duration: 3 + i * 0.5,
-                          repeat: Infinity,
-                          delay: i * 0.4,
-                        }}
-                      />
-                    ))}
+                    {/* Simplified Mobile-Friendly Particles */}
+                    <div className="hidden md:block">
+                      {[...Array(3)].map((_, i) => (
+                        <motion.div
+                          key={i}
+                          className="absolute w-1 h-1 bg-red-400/40 rounded-full"
+                          style={{
+                            left: `${30 + Math.random() * 40}%`,
+                            top: `${30 + Math.random() * 40}%`,
+                          }}
+                          animate={{
+                            y: [-4, 4, -4],
+                            opacity: [0.3, 0.6, 0.3]
+                          }}
+                          transition={{
+                            duration: 2 + i * 0.3,
+                            repeat: Infinity,
+                            delay: i * 0.2,
+                          }}
+                        />
+                      ))}
+                    </div>
 
                     {/* Laptop/Device Mockup */}
                     <motion.div 
-                      className="relative transform rotate-12 hover:rotate-6 transition-transform duration-500"
-                      whileHover={{ scale: 1.05 }}
+                      className="relative transform rotate-6 md:rotate-12 hover:rotate-3 md:hover:rotate-6 transition-transform duration-300"
+                      whileHover={{ scale: 1.02 }}
                     >
-                      {/* Laptop Base */}
-                      <div className="w-64 md:w-80 h-40 md:h-48 bg-gradient-to-br from-gray-700 to-gray-900 rounded-xl shadow-2xl">
+                      {/* Mobile-Optimized Device Mockup */}
+                      <div className="w-56 md:w-64 lg:w-80 h-32 md:h-40 lg:h-48 bg-gradient-to-br from-gray-700 to-gray-900 rounded-xl shadow-2xl">
                         {/* Screen */}
                         <div className="w-full h-full bg-black rounded-lg p-4 relative overflow-hidden">
                           {/* Screen Header */}
@@ -314,10 +313,10 @@ SentriOS <span className="gradient-text">Development Roadmap</span>
                       <div className="w-12 h-12 bg-red-500/10 rounded-xl flex items-center justify-center">
                         <motion.div
                           animate={{
-                            rotateY: [0, 360]
+                            rotate: [0, 5, -5, 0]
                           }}
                           transition={{
-                            duration: 4,
+                            duration: 3,
                             repeat: Infinity,
                             ease: "easeInOut"
                           }}

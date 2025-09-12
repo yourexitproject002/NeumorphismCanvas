@@ -11,27 +11,15 @@ export default function Footer() {
   const socialLinks = [
     {
       icon: <Twitter size={20} />,
-      href: "#",
-      label: "Twitter",
+      href: "http://x.com/SentriOS",
+      label: "X / Twitter",
       testId: "social-twitter",
     },
     {
       icon: <MessageCircle size={20} />,
-      href: "#",
+      href: "https://t.me/SentriOS",
       label: "Telegram",
       testId: "social-telegram",
-    },
-    {
-      icon: <Settings size={20} />,
-      href: "#",
-      label: "Discord",
-      testId: "social-discord",
-    },
-    {
-      icon: <FileText size={20} />,
-      href: "#",
-      label: "Documentation",
-      testId: "social-docs",
     },
   ];
 
@@ -49,7 +37,9 @@ export default function Footer() {
             <motion.a
               key={social.label}
               href={social.href}
-              className="neumorphic w-12 h-12 rounded-xl flex items-center justify-center neumorphic-hover text-foreground hover:text-primary transition-colors"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="neumorphic w-12 h-12 rounded-xl flex items-center justify-center neumorphic-hover text-foreground hover:text-red-500 transition-colors"
               whileHover={{
                 scale: 1.1,
                 rotateY: 10,
