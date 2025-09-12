@@ -30,7 +30,7 @@ export default function Navbar() {
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
             <div className="w-8 h-8 rounded-lg flex items-center justify-center">
-              <img src="/attached_assets/SentriOS-Logo.png" alt="SentriOS" className="w-8 h-8 rounded-lg" data-testid="logo-image" />
+              <img src="/attached_assets/SentriOS-Logo_1757670167076.png" alt="SentriOS" className="w-8 h-8 rounded-lg" data-testid="logo-image" />
             </div>
             <span className="text-xl font-bold text-foreground font-chakra" data-testid="brand-name">SentriOS</span>
           </motion.div>
