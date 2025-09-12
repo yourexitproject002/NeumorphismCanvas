@@ -171,10 +171,10 @@ export default function HeroSection() {
               transition={{ type: "spring", stiffness: 300, damping: 20 }}
             >
               <Button 
-                className="bg-primary text-primary-foreground px-10 py-4 rounded-2xl font-semibold text-lg shadow-2xl"
+                className="px-10 py-4 rounded-2xl font-semibold text-lg shadow-2xl text-white"
                 style={{
-                  background: "linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary)) 100%)",
-                  boxShadow: "0 10px 40px rgba(var(--primary), 0.4), 0 0 0 1px rgba(var(--primary), 0.1)",
+                  background: "linear-gradient(135deg, #3b82f6 0%, #2563eb 100%)",
+                  boxShadow: "0 10px 40px rgba(59, 130, 246, 0.4), 0 0 0 1px rgba(59, 130, 246, 0.2)",
                 }}
                 data-testid="hero-cta-launch"
               >
