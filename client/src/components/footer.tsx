@@ -73,10 +73,13 @@ export default function Footer() {
         >
           <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
             <Button
+              asChild
               className="bg-primary text-primary-foreground px-8 py-4 rounded-lg neumorphic-hover font-semibold text-lg"
               data-testid="footer-early-access"
             >
-              Launch App
+              <a href="https://console.sentri-os.com" target="_blank" rel="noopener noreferrer">
+                Launch App
+              </a>
             </Button>
           </motion.div>
         </motion.div>

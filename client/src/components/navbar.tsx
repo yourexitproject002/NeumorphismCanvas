@@ -63,10 +63,13 @@ export default function Navbar() {
             whileTap={{ scale: 0.95 }}
           >
             <Button 
+              asChild
               className="hidden md:block bg-primary text-primary-foreground px-6 py-3 rounded-lg neumorphic-hover font-semibold"
               data-testid="cta-early-access"
             >
-              Launch App
+              <a href="https://console.sentri-os.com" target="_blank" rel="noopener noreferrer">
+                Launch App
+              </a>
             </Button>
           </motion.div>
 
@@ -106,10 +109,13 @@ export default function Navbar() {
             </motion.button>
           ))}
           <Button 
+            asChild
             className="w-full bg-primary text-primary-foreground mt-4 rounded-lg neumorphic-hover font-semibold"
             data-testid="mobile-cta-early-access"
           >
-            Launch App
+            <a href="https://console.sentri-os.com" target="_blank" rel="noopener noreferrer">
+              Launch App
+            </a>
           </Button>
         </motion.div>
       </div>

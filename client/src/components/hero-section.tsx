@@ -171,6 +171,7 @@ export default function HeroSection() {
               transition={{ type: "spring", stiffness: 300, damping: 20 }}
             >
               <Button 
+                asChild
                 className="px-10 py-4 rounded-2xl font-semibold text-lg shadow-2xl text-white"
                 style={{
                   background: "linear-gradient(135deg, #ef4444 0%, #dc2626 100%)",
@@ -178,7 +179,9 @@ export default function HeroSection() {
                 }}
                 data-testid="hero-cta-launch"
               >
-                Launch App →
+                <a href="https://console.sentri-os.com" target="_blank" rel="noopener noreferrer">
+                  Launch App →
+                </a>
               </Button>
             </motion.div>
             

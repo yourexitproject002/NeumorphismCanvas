@@ -118,10 +118,13 @@ export default function AIToolsSection() {
                 </div>
               </div>
               <Button 
+                asChild
                 className="w-full bg-primary text-primary-foreground py-2 rounded-lg text-sm font-semibold"
                 data-testid="access-vault-button"
               >
-                Access Vault
+                <a href="https://console.sentri-os.com" target="_blank" rel="noopener noreferrer">
+                  Access Vault
+                </a>
               </Button>
             </div>
           </motion.div>
