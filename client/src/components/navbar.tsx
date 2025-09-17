@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Menu, X, Shield } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logoImage from "@assets/LOGONOG BG OS (1)_1758079977799.png";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -29,8 +30,8 @@ export default function Navbar() {
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
-            <div className="w-8 h-8 rounded-lg bg-red-500 flex items-center justify-center">
-              <Shield className="w-5 h-5 text-white" data-testid="logo-image" />
+            <div className="w-8 h-8 flex items-center justify-center">
+              <img src={logoImage} alt="SentriOS" className="w-8 h-8 rounded-lg object-cover" data-testid="logo-image" />
             </div>
             <span className="text-xl font-bold text-foreground font-chakra" data-testid="brand-name">SentriOS</span>
           </motion.div>

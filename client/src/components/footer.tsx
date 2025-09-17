@@ -7,8 +7,8 @@ import {
   MessageCircle,
   Settings,
   FileText,
-  Shield,
 } from "lucide-react";
+import logoImage from "@assets/LOGONOG BG OS (1)_1758079977799.png";
 
 export default function Footer() {
   const ref = useRef(null);
@@ -96,9 +96,11 @@ export default function Footer() {
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
-            <div className="w-8 h-8 bg-red-500 rounded-lg flex items-center justify-center">
-              <Shield
-                className="w-5 h-5 text-white"
+            <div className="w-8 h-8 flex items-center justify-center">
+              <img
+                src={logoImage}
+                alt="SentriOS"
+                className="w-8 h-8 rounded-lg object-cover"
                 data-testid="footer-logo-image"
               />
             </div>
