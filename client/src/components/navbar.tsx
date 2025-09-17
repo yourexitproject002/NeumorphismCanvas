@@ -30,8 +30,8 @@ export default function Navbar() {
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
-            <div className="w-8 h-8 flex items-center justify-center">
-              <img src={logoImage} alt="SentriOS" className="w-8 h-8 rounded-lg object-cover" data-testid="logo-image" />
+            <div className="w-6 h-6 flex items-center justify-center">
+              <img src={logoImage} alt="SentriOS" className="w-6 h-6 rounded-lg object-cover" data-testid="logo-image" />
             </div>
             <span className="text-xl font-bold text-foreground font-chakra" data-testid="brand-name">SentriOS</span>
           </motion.div>

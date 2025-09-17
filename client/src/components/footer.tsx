@@ -96,11 +96,11 @@ export default function Footer() {
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
-            <div className="w-8 h-8 flex items-center justify-center">
+            <div className="w-4 h-4 flex items-center justify-center">
               <img
                 src={logoImage}
                 alt="SentriOS"
-                className="w-8 h-8 rounded-lg object-cover"
+                className="w-4 h-4 rounded-lg object-cover"
                 data-testid="footer-logo-image"
               />
             </div>
